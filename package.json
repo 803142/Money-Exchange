@@ -15,7 +15,7 @@
     "url": "https://github.com/SergeyKovalchuk/Money-Exchange/issues"
   },
   "devDependencies": {
-    "mocha": "^5.2.0"
+    "mocha": "^11.7.6"
   },
   "homepage": "https://github.com/SergeyKovalchuk/Money-Exchange#readme"
 }
